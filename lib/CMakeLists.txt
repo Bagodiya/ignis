@@ -1,0 +1,6 @@
+add_subdirectory(Frontend)
+add_subdirectory(Dialect)
+add_subdirectory(IRGen)
+add_subdirectory(Transforms)
+add_subdirectory(Conversion)
+add_subdirectory(Backend)
